@@ -16,7 +16,7 @@ This project is built using Python basics like functions, loops, and conditional
 
 ## How to Run:
 1. Clone the repository:
-   git clone https://github.com/your-username/Quiz-Game.git
+  https://github.com/prem-1306/Quiz-Game.git
 
 2. Navigate into the folder:
    cd Quiz-Game
